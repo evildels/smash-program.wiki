@@ -1,4 +1,4 @@
-# **Smash Program for partners**
+
 
 ***
 ## Smash advantages:
